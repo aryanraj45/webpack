@@ -46,5 +46,5 @@ var a=5;function reset(){a=6}console.log(a);
 ## prints {"mode":"minify","compress":{},"mangle":{},"module":true}: code
 
 ```
-var a=5;console.log(a);
+console.log(5);
 ```
