@@ -64,5 +64,5 @@ g(A);
 ## prints {"mode":"minify","compress":{},"mangle":false}: code
 
 ```
-{class A{m(){return new class{n(){return A}}}}g(A)}
+g(class A{m(){return new class{n(){return A}}}});
 ```
